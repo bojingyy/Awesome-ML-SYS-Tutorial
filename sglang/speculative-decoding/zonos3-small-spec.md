@@ -1,6 +1,6 @@
 <!--
 DRAFT. ZONOS3-Small is released (Zyphra/ZONOS3-Small, Apache-2.0) and its DFlash2 draft is pinned in SGLang-Omni (sgl-project/sglang-omni#5865).
-- Still open: the author line and acknowledged names are marked TODO(authors). The pipeline figure is marked TODO(figure).
+- Still open: the author line and acknowledged names are marked TODO(authors).
 - Part 2's engine numbers come from the engine deep dive (PR 322); confirm they hold on the released checkpoint before merging. TODO(engine)
 - Figures copied from PR 315 and PR 322 sit in images/ next to this file.
 -->
@@ -89,7 +89,9 @@ The [speculative decoding deep dive](https://github.com/zhaochenyang20/Awesome-M
 
 A draft is only as good as its training data and recipe. Across those 15 models we settled on one pipeline, with two recipes for different kinds of target.
 
-<!-- TODO(figure): one-row pipeline diagram: label -> capture features -> train -> score offline -> serve and gate -->
+<div align="center">
+  <img src="images/spec-decode-pipeline.svg" alt="Draft training pipeline: label with the target's own outputs, capture the features the draft reads, train, score offline with exact greedy rounds, then serve and gate." width="90%">
+</div>
 
 1. **Label with the target's own outputs, through the served path.** The draft learns to predict what *this* target writes, not what a dataset says. We build each training input exactly as the server feeds the target, then check that the target's top choice on the rebuilt input matches the served token (97.9–99.6% across models) before training. The server and a model's reference processor can disagree: Fun-ASR's server keeps an eighth of the audio frames, and prompts differ too.
 2. **Capture the features the draft reads.** For ASR models we cache the audio embeddings once and train on the decoder alone.

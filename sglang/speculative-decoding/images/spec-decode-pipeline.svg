@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 262" role="img" aria-label="Draft training pipeline: label with the target's own outputs, capture the features the draft reads, train, score offline with exact greedy rounds, then serve and gate">
+  <rect width="800" height="262" fill="#F8FAFC"/>
+  <text x="24.0" y="30.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="bold" fill="#0F172A" text-anchor="start">One pipeline for every draft</text>
+  <text x="24.0" y="50.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#475569" text-anchor="start">From the target’s own outputs to a draft that is served, and on by default only if it passes.</text>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+  <rect x="24.0" y="84.0" width="132.0" height="92.0" rx="6" fill="#FFF7ED" stroke="#D9731A" stroke-width="1.2"/>
+  <text x="90.0" y="108.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#D9731A" text-anchor="middle">1</text>
+  <text x="90.0" y="128.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Label</text>
+  <text x="90.0" y="148.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">target's own outputs,</text>
+  <text x="90.0" y="164.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">via the served path</text>
+  <line x1="159.0" y1="130.0" x2="176.0" y2="130.0" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="179.0" y="84.0" width="132.0" height="92.0" rx="6" fill="#FFF7ED" stroke="#D9731A" stroke-width="1.2"/>
+  <text x="245.0" y="108.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#D9731A" text-anchor="middle">2</text>
+  <text x="245.0" y="128.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Capture</text>
+  <text x="245.0" y="148.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">the features</text>
+  <text x="245.0" y="164.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">the draft reads</text>
+  <line x1="314.0" y1="130.0" x2="331.0" y2="130.0" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="334.0" y="84.0" width="132.0" height="92.0" rx="6" fill="#E3EAFB" stroke="#2B52D6" stroke-width="1.2"/>
+  <text x="400.0" y="108.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#2B52D6" text-anchor="middle">3</text>
+  <text x="400.0" y="128.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Train</text>
+  <text x="400.0" y="148.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">the draft on</text>
+  <text x="400.0" y="164.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">those labels</text>
+  <line x1="469.0" y1="130.0" x2="486.0" y2="130.0" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="489.0" y="84.0" width="132.0" height="92.0" rx="6" fill="#E6F6F2" stroke="#0E9F86" stroke-width="1.2"/>
+  <text x="555.0" y="108.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E9F86" text-anchor="middle">4</text>
+  <text x="555.0" y="128.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Score offline</text>
+  <text x="555.0" y="148.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">exact greedy rounds</text>
+  <text x="555.0" y="164.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">on held-out data</text>
+  <line x1="624.0" y1="130.0" x2="641.0" y2="130.0" stroke="#64748B" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="644.0" y="84.0" width="132.0" height="92.0" rx="6" fill="#E6F6F2" stroke="#0E9F86" stroke-width="1.2"/>
+  <text x="710.0" y="108.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0E9F86" text-anchor="middle">5</text>
+  <text x="710.0" y="128.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#0F172A" text-anchor="middle">Serve and gate</text>
+  <text x="710.0" y="148.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">on by default only</text>
+  <text x="710.0" y="164.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#475569" text-anchor="middle">if it passes</text>
+  <path d="M28.0,186.0 L28.0,192.0 L307.0,192.0 L307.0,186.0" fill="none" stroke="#D9731A" stroke-width="1.2"/>
+  <text x="167.5" y="210.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#D9731A" text-anchor="middle">Data</text>
+  <path d="M338.0,186.0 L338.0,192.0 L462.0,192.0 L462.0,186.0" fill="none" stroke="#2B52D6" stroke-width="1.2"/>
+  <text x="400.0" y="210.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#2B52D6" text-anchor="middle">Train</text>
+  <path d="M493.0,186.0 L493.0,192.0 L772.0,192.0 L772.0,186.0" fill="none" stroke="#0E9F86" stroke-width="1.2"/>
+  <text x="632.5" y="210.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#0E9F86" text-anchor="middle">Check</text>
+  <text x="24.0" y="244.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#64748B" text-anchor="start">Before training, labels are checked: the target’s top choice on the rebuilt input matches the served token on 97.9–99.6% of positions.</text>
+</svg>
